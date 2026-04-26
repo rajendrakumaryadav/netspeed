@@ -1,0 +1,9 @@
+{
+  "name": "Net Speed Monitor",
+  "description": "Displays real-time network upload and download speeds in the GNOME top bar, next to system indicators (WiFi, battery, clock, etc.).",
+  "uuid": "netspeed@rajendrakumaryadav.github.io",
+  "version": 1,
+  "shell-version": ["45", "46", "47", "48", "49", "50"],
+  "url": "https://github.com/rajendrakumaryadav/netspeed",
+  "settings-schema": "org.gnome.shell.extensions.netspeed"
+}

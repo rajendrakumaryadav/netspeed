@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.net-speed-monitor"
+          path="/org/gnome/shell/extensions/net-speed-monitor/">
+
+    <key name="update-interval" type="i">
+      <default>1500</default>
+      <summary>Update interval (ms)</summary>
+      <description>How often the speed display refreshes, in milliseconds.</description>
+    </key>
+
+    <key name="show-upload" type="b">
+      <default>true</default>
+      <summary>Show upload speed</summary>
+      <description>Whether to display the upload (↑) row.</description>
+    </key>
+
+    <key name="show-download" type="b">
+      <default>true</default>
+      <summary>Show download speed</summary>
+      <description>Whether to display the download (↓) row.</description>
+    </key>
+
+    <key name="down-color" type="s">
+      <default>'#8be9fd'</default>
+      <summary>Download label color</summary>
+      <description>CSS color string for the download speed label.</description>
+    </key>
+
+    <key name="up-color" type="s">
+      <default>'#ff79c6'</default>
+      <summary>Upload label color</summary>
+      <description>CSS color string for the upload speed label.</description>
+    </key>
+
+  </schema>
+</schemalist>
